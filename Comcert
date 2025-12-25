@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Live Concert</title>
+
+<style>
+body{
+  margin:0;
+  font-family: Arial, sans-serif;
+  background:#000;
+  color:#fff;
+}
+.hero{
+  background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.9)),
+  url('https://images.unsplash.com/photo-1507874457470-272b3c8d8ee2');
+  background-size:cover;
+  background-position:center;
+  padding:100px 20px;
+  text-align:center;
+}
+.hero h1{
+  font-size:40px;
+  margin-bottom:10px;
+}
+.hero p{
+  font-size:18px;
+  color:#ddd;
+}
+.btn{
+  display:inline-block;
+  margin-top:20px;
+  padding:15px 30px;
+  background:#ff0055;
+  color:white;
+  text-decoration:none;
+  font-size:18px;
+  border-radius:30px;
+}
+.section{
+  padding:50px 20px;
+  text-align:center;
+}
+.lineup img{
+  width:100%;
+  max-width:300px;
+  border-radius:15px;
+}
+.watch{
+  background:#111;
+  padding:40px;
+  border-radius:20px;
+  max-width:400px;
+  margin:0 auto;
+}
+.footer{
+  padding:20px;
+  font-size:14px;
+  color:#aaa;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <h1>LIVE MUSIC CONCERT</h1>
+  <p>Streaming Worldwide</p>
+  <a href="#watch" class="btn">Watch Live</a>
+</div>
+
+<!-- ABOUT -->
+<div class="section">
+  <h2>About The Event</h2>
+  <p>Enjoy a powerful live music performance streamed online for audiences everywhere.</p>
+</div>
+
+<!-- LINE UP -->
+<div class="section lineup">
+  <h2>Featured Artists</h2>
+  <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f">
+  <p>Special Guests & Top Performers</p>
+</div>
+
+<!-- WATCH LIVE -->
+<div class="section" id="watch">
+  <h2>Watch Live</h2>
+  <div class="watch">
+    <p>Tap the button below to watch the concert live.</p>
+    <a href="https://YOUR-LIVE-LINK.com" class="btn">Watch Live Now</a>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+  © Live Concert • All Rights Reserved
+</div>
+
+</body>
+</html>
